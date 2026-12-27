@@ -1,0 +1,7 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Conexión con TikTok · Calira Publisher</title><link rel="stylesheet" href="../style.css"></head><body>
+<h1>Conexión con TikTok</h1><p id="m">Comprobando…</p>
+<script>
+const p=new URLSearchParams(location.search),c=p.get('code'),e=p.get('error');
+document.getElementById('m').textContent = c ? 'Autorización recibida. Ya puedes volver a Claude: el código se ha guardado en esta página solo durante unos minutos.' : (e ? 'TikTok ha devuelto un error: '+e : 'No hay ninguna autorización pendiente.');
+</script>
+<footer><a href="../index.html">Calira Books</a></footer></body></html>
